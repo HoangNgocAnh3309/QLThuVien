@@ -84,11 +84,29 @@
     <Compile Include="All User Control\UC_KhoSach.Designer.cs">
       <DependentUpon>UC_KhoSach.cs</DependentUpon>
     </Compile>
+    <Compile Include="All User Control\UC_NhanSu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="All User Control\UC_NhanSu.Designer.cs">
+      <DependentUpon>UC_NhanSu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="All User Control\UC_QLMuonTra.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="All User Control\UC_QLMuonTra.Designer.cs">
+      <DependentUpon>UC_QLMuonTra.cs</DependentUpon>
+    </Compile>
     <Compile Include="All User Control\UC_TongQuan.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="All User Control\UC_TongQuan.Designer.cs">
       <DependentUpon>UC_TongQuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="All User Control\UC_TroliAI.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="All User Control\UC_TroliAI.Designer.cs">
+      <DependentUpon>UC_TroliAI.cs</DependentUpon>
     </Compile>
     <Compile Include="DangNhapQuanLi.cs">
       <SubType>Form</SubType>
@@ -107,8 +125,17 @@
     <EmbeddedResource Include="All User Control\UC_KhoSach.resx">
       <DependentUpon>UC_KhoSach.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="All User Control\UC_NhanSu.resx">
+      <DependentUpon>UC_NhanSu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="All User Control\UC_QLMuonTra.resx">
+      <DependentUpon>UC_QLMuonTra.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="All User Control\UC_TongQuan.resx">
       <DependentUpon>UC_TongQuan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="All User Control\UC_TroliAI.resx">
+      <DependentUpon>UC_TroliAI.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="DangNhapQuanLi.resx">
       <DependentUpon>DangNhapQuanLi.cs</DependentUpon>

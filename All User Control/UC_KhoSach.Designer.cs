@@ -130,7 +130,7 @@
             // 
             // guna2PictureBox1
             // 
-            this.guna2PictureBox1.BorderRadius = 20;
+            this.guna2PictureBox1.BorderRadius = 10;
             this.guna2PictureBox1.ImageRotate = 0F;
             this.guna2PictureBox1.Location = new System.Drawing.Point(0, 0);
             this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);

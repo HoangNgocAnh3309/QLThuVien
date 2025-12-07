@@ -27,3 +27,6 @@ E:\BTL_NET\QLThuVien\QLThuVien\bin\Debug\System.Runtime.CompilerServices.Unsafe.
 E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.All_User_Control.UC_KhoSach.resources
 E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.DangNhapQuanLi.resources
 E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.dashboard.resources
+E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.All_User_Control.UC_TroliAI.resources
+E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.All_User_Control.UC_QLMuonTra.resources
+E:\BTL_NET\QLThuVien\QLThuVien\obj\Debug\QLThuVien.All_User_Control.UC_NhanSu.resources

@@ -28,5 +28,17 @@ namespace QLThuVien
             uC_KhoSach1.Visible = true;
             uC_KhoSach1.BringToFront();
         }
+
+        private void guna2Button18_Click(object sender, EventArgs e)
+        {
+            uC_TroliAI1.Visible = true;
+            uC_TroliAI1.BringToFront();
+        }
+
+        private void guna2Button17_Click(object sender, EventArgs e)
+        {
+            uC_QLMuonTra1.Visible = true;
+            uC_QLMuonTra1.BringToFront();
+        }
     }
 }

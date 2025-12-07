@@ -71,9 +71,13 @@
             this.guna2Panel12 = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2Elipse1 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
             this.guna2Panel15 = new Guna.UI2.WinForms.Guna2Panel();
+            this.uC_TroliAI1 = new QLThuVien.All_User_Control.UC_TroliAI();
+            this.uC_KhoSach1 = new QLThuVien.All_User_Control.UC_KhoSach();
             this.uC_TongQuan1 = new QLThuVien.All_User_Control.UC_TongQuan();
             this.guna2Elipse2 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
-            this.uC_KhoSach1 = new QLThuVien.All_User_Control.UC_KhoSach();
+            this.guna2Elipse3 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
+            this.guna2Elipse4 = new Guna.UI2.WinForms.Guna2Elipse(this.components);
+            this.uC_QLMuonTra1 = new QLThuVien.All_User_Control.UC_QLMuonTra();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.guna2Panel3.SuspendLayout();
             this.guna2Panel6.SuspendLayout();
@@ -580,6 +584,7 @@
             this.guna2Button18.TabIndex = 5;
             this.guna2Button18.Text = "Trợ lí AI";
             this.guna2Button18.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.guna2Button18.Click += new System.EventHandler(this.guna2Button18_Click);
             // 
             // guna2Button17
             // 
@@ -598,6 +603,7 @@
             this.guna2Button17.TabIndex = 6;
             this.guna2Button17.Text = "Quản lí mượn/trả";
             this.guna2Button17.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.guna2Button17.Click += new System.EventHandler(this.guna2Button17_Click);
             // 
             // guna2Button16
             // 
@@ -662,12 +668,30 @@
             // 
             // guna2Panel15
             // 
-            this.guna2Panel15.Controls.Add(this.uC_KhoSach1);
             this.guna2Panel15.Controls.Add(this.uC_TongQuan1);
+            this.guna2Panel15.Controls.Add(this.uC_TroliAI1);
+            this.guna2Panel15.Controls.Add(this.uC_KhoSach1);
+            this.guna2Panel15.Controls.Add(this.uC_QLMuonTra1);
             this.guna2Panel15.Location = new System.Drawing.Point(225, 0);
             this.guna2Panel15.Name = "guna2Panel15";
             this.guna2Panel15.Size = new System.Drawing.Size(1015, 570);
             this.guna2Panel15.TabIndex = 9;
+            // 
+            // uC_TroliAI1
+            // 
+            this.uC_TroliAI1.Location = new System.Drawing.Point(0, 0);
+            this.uC_TroliAI1.Name = "uC_TroliAI1";
+            this.uC_TroliAI1.Size = new System.Drawing.Size(1015, 570);
+            this.uC_TroliAI1.TabIndex = 2;
+            // 
+            // uC_KhoSach1
+            // 
+            this.uC_KhoSach1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.uC_KhoSach1.Location = new System.Drawing.Point(0, 0);
+            this.uC_KhoSach1.Margin = new System.Windows.Forms.Padding(2);
+            this.uC_KhoSach1.Name = "uC_KhoSach1";
+            this.uC_KhoSach1.Size = new System.Drawing.Size(1015, 570);
+            this.uC_KhoSach1.TabIndex = 1;
             // 
             // uC_TongQuan1
             // 
@@ -683,14 +707,20 @@
             // 
             this.guna2Elipse2.TargetControl = this;
             // 
-            // uC_KhoSach1
+            // guna2Elipse3
             // 
-            this.uC_KhoSach1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
-            this.uC_KhoSach1.Location = new System.Drawing.Point(0, 0);
-            this.uC_KhoSach1.Margin = new System.Windows.Forms.Padding(2);
-            this.uC_KhoSach1.Name = "uC_KhoSach1";
-            this.uC_KhoSach1.Size = new System.Drawing.Size(1015, 570);
-            this.uC_KhoSach1.TabIndex = 1;
+            this.guna2Elipse3.TargetControl = this;
+            // 
+            // guna2Elipse4
+            // 
+            this.guna2Elipse4.TargetControl = this;
+            // 
+            // uC_QLMuonTra1
+            // 
+            this.uC_QLMuonTra1.Location = new System.Drawing.Point(0, 0);
+            this.uC_QLMuonTra1.Name = "uC_QLMuonTra1";
+            this.uC_QLMuonTra1.Size = new System.Drawing.Size(1015, 570);
+            this.uC_QLMuonTra1.TabIndex = 3;
             // 
             // dashboard
             // 
@@ -770,5 +800,9 @@
         private All_User_Control.UC_TongQuan uC_TongQuan1;
         private All_User_Control.UC_KhoSach uC_KhoSach1;
         private Guna.UI2.WinForms.Guna2Elipse guna2Elipse2;
+        private Guna.UI2.WinForms.Guna2Elipse guna2Elipse3;
+        private All_User_Control.UC_TroliAI uC_TroliAI1;
+        private Guna.UI2.WinForms.Guna2Elipse guna2Elipse4;
+        private All_User_Control.UC_QLMuonTra uC_QLMuonTra1;
     }
 }
